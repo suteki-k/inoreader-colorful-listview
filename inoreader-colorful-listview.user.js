@@ -4,7 +4,7 @@
 // @version      2.0.0
 // @description  Inoreaderの記事リストを、フィードソースごとに自動で色分けする
 // @author       zzznu
-// @license      MIT
+// @license      LicenseRef-MITNC-1.0
 // @match        https://*.inoreader.com/*
 // @grant        none
 // @inject-into  content
